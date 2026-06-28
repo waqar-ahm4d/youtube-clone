@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Web App</title>
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+
+    <header class="header_container">
+        <div class="logo_section">
+            <span class="menu_icon">☰</span>
+            <h1 class="app_logo">MyTube<span class="country_code">PK</span></h1>
+        </div>
+        <div class="search_section">
+            <input type="text" class="search_input" placeholder="Search">
+            <button class="search_btn">🔍</button>
+            <button class="mic_btn">🎙️</button>
+        </div>
+        <div class="profile_section">
+            <button class="create_btn">+ Create</button>
+            <span class="bell_icon">🔔</span>
+            <div class="user_avatar">W</div>
+        </div>
+    </header>
+
+    <div class="app_body_wrapper">
+        
+        <aside class="sidebar_container">
+            <div class="sidebar_group">
+                <div class="sidebar_item active_item">🏠 <span>Home</span></div>
+                <div class="sidebar_item">🩳 <span>Shorts</span></div>
+            </div>
+            <hr class="section_divider">
+            <div class="sidebar_group">
+                <h4 class="sidebar_heading">Subscriptions</h4>
+                <div class="sidebar_item">👤 <span>Code Labs</span></div>
+                <div class="sidebar_item">👤 <span>Tech Academy</span></div>
+                <div class="sidebar_item">👤 <span>Pixel Grid UI</span></div>
+            </div>
+        </aside>
+
+        <main class="content_area">
+            
+            <div class="filter_tags_row">
+                <button class="tag_btn active_tag">All</button>
+                <button class="tag_btn">JavaScript</button>
+                <button class="tag_btn">programming</button>
+                <button class="tag_btn">AI</button>
+                <button class="tag_btn">Web Development</button>
+                <button class="tag_btn">Recently Watched</button>
+                <button class="tag_btn">Recently Uploaded</button>
+            </div>
+
+            <section class="video_grid" id="video_grid_container">
+                
+                <!-- <div class="video_card">
+                    <div class="thumbnail_wrapper">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500" alt="Thumbnail" class="video_thumbnail">
+                        <span class="video_duration">22:15</span>
+                    </div>
+                    <div class="video_details_wrapper">
+                        <div class="channel_avatar"></div>
+                        <div class="text_details">
+                            <h3 class="video_title">JavaScript Tutorial Full Course - Beginner to Pro</h3>
+                            <p class="channel_name">SuperSimpleDev</p>
+                            <p class="video_metadata">8.9M views • 2 years ago</p>
+                        </div>
+                        <span class="options_dots">⋮</span>
+                    </div>
+                </div>
+
+                <div class="video_card">
+                    <div class="thumbnail_wrapper">
+                        <img src="https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=500" alt="Thumbnail" class="video_thumbnail">
+                        <span class="video_duration">7:44</span>
+                    </div>
+                    <div class="video_details_wrapper">
+                        <div class="channel_avatar"></div>
+                        <div class="text_details">
+                            <h3 class="video_title">Tooltips & Menus With No JavaScript – CSS Anchor Positioning</h3>
+                            <p class="channel_name">Pixel Grid UI</p>
+                            <p class="video_metadata">2.6K views • 1 day ago</p>
+                        </div>
+                        <span class="options_dots">⋮</span>
+                    </div>
+                </div>
+
+                <div class="video_card">
+                    <div class="thumbnail_wrapper">
+                        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500" alt="Thumbnail" class="video_thumbnail">
+                        <span class="video_duration">2:41:21</span>
+                    </div>
+                    <div class="video_details_wrapper">
+                        <div class="channel_avatar"></div>
+                        <div class="text_details">
+                            <h3 class="video_title">JavaScript DOM Manipulation – Full Course for Beginners</h3>
+                            <p class="channel_name">freeCodeCamp.org</p>
+                            <p class="video_metadata">1.4M views • 3 years ago</p>
+                        </div>
+                        <span class="options_dots">⋮</span>
+                    </div>
+                </div> -->
+
+            </section>
+        </main>
+
+    </div>
+<!-- <script type="module" src="./app.js"></script> -->
+<script type="module" src="./fetch_youtube.js"></script>
+</body>
+</html>
