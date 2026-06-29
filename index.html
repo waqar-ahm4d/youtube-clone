@@ -1,62 +1,61 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>YouTube Web App</title>
-    <link rel="stylesheet" href="./style.css">
-
-</head>
-<body>
-
+    <link rel="icon" href="https://www.youtube.com/s/desktop/6740ecb6/img/favicon_32x32.png" sizes="32x32">
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
     <header class="header_container">
-        <div class="logo_section">
-            <span class="menu_icon">☰</span>
-            <h1 class="app_logo">MyTube<span class="country_code">PK</span></h1>
+      <div class="logo_section">
+        <span class="menu_icon">☰</span>
+        <h1 class="app_logo">MyTube<span class="country_code">PK</span></h1>
+      </div>
+      <div class="search_section">
+        <div class="search_input_wrapper">
+          <input type="text" class="search_input" placeholder="Search" />
+          <div class="suggestions_box" id="suggestions_box_panel"></div>
         </div>
-        <div class="search_section">
-            <input type="text" class="search_input" placeholder="Search">
-            <button class="search_btn">🔍</button>
-            <button class="mic_btn">🎙️</button>
-        </div>
-        <div class="profile_section">
-            <button class="create_btn">+ Create</button>
-            <span class="bell_icon">🔔</span>
-            <div class="user_avatar">W</div>
-        </div>
+        <button class="search_btn">🔍</button>
+        <button class="mic_btn">🎙️</button>
+      </div>
+      <div class="profile_section">
+        <button class="create_btn">+ Create</button>
+        <span class="bell_icon">🔔</span>
+        <div class="user_avatar">W</div>
+      </div>
     </header>
 
     <div class="app_body_wrapper">
-        
-        <aside class="sidebar_container">
-            <div class="sidebar_group">
-                <div class="sidebar_item active_item">🏠 <span>Home</span></div>
-                <div class="sidebar_item">🩳 <span>Shorts</span></div>
-            </div>
-            <hr class="section_divider">
-            <div class="sidebar_group">
-                <h4 class="sidebar_heading">Subscriptions</h4>
-                <div class="sidebar_item">👤 <span>Code Labs</span></div>
-                <div class="sidebar_item">👤 <span>Tech Academy</span></div>
-                <div class="sidebar_item">👤 <span>Pixel Grid UI</span></div>
-            </div>
-        </aside>
+      <aside class="sidebar_container">
+        <div class="sidebar_group">
+          <div class="sidebar_item active_item">🏠 <span>Home</span></div>
+          <div class="sidebar_item">🩳 <span>Shorts</span></div>
+        </div>
+        <hr class="section_divider" />
+        <div class="sidebar_group">
+          <h4 class="sidebar_heading">Subscriptions</h4>
+          <div class="sidebar_item">👤 <span>Code Labs</span></div>
+          <div class="sidebar_item">👤 <span>Tech Academy</span></div>
+          <div class="sidebar_item">👤 <span>Pixel Grid UI</span></div>
+        </div>
+      </aside>
 
-        <main class="content_area">
-            
-            <div class="filter_tags_row">
-                <button class="tag_btn active_tag">All</button>
-                <button class="tag_btn">JavaScript</button>
-                <button class="tag_btn">programming</button>
-                <button class="tag_btn">AI</button>
-                <button class="tag_btn">Web Development</button>
-                <button class="tag_btn">Recently Watched</button>
-                <button class="tag_btn">Recently Uploaded</button>
-            </div>
+      <main class="content_area">
+        <div class="filter_tags_row">
+          <button class="tag_btn active_tag">All</button>
+          <button class="tag_btn">JavaScript</button>
+          <button class="tag_btn">programming</button>
+          <button class="tag_btn">AI</button>
+          <button class="tag_btn">Web Development</button>
+          <button class="tag_btn">Recently Watched</button>
+          <button class="tag_btn">Recently Uploaded</button>
+        </div>
 
-            <section class="video_grid" id="video_grid_container">
-                
-                <!-- <div class="video_card">
+        <section class="video_grid" id="video_grid_container">
+          <!-- <div class="video_card">
                     <div class="thumbnail_wrapper">
                         <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500" alt="Thumbnail" class="video_thumbnail">
                         <span class="video_duration">22:15</span>
@@ -103,12 +102,11 @@
                         <span class="options_dots">⋮</span>
                     </div>
                 </div> -->
-
-            </section>
-        </main>
-
+        </section>
+      </main>
     </div>
-<!-- <script type="module" src="./app.js"></script> -->
-<script type="module" src="./fetch_youtube.js"></script>
-</body>
+    <!-- <script type="module" src="./app.js"></script> -->
+    <!-- <script type="module" src="./fetch_youtube_mock_views.js"></script> -->
+    <script type="module" src="./fetch_youtube_real_views.js"></script>
+  </body>
 </html>

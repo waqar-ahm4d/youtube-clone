@@ -99,7 +99,48 @@ body {
     height: 40px;
     cursor: pointer;
 }
+/* Search Area Structural Overhaul */
+.search_input_wrapper {
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
 
+/* Dropdown Floating Panel Design */
+.suggestions_box {
+    position: absolute;
+    top: 105%;
+    left: 0;
+    width: 100%;
+    background-color: #212121;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+    z-index: 200;
+    overflow: hidden;
+    display: none; /* Default hidden */
+    border: 1px solid #303030;
+}
+
+/* Individual Suggestion Row */
+.suggestion_item {
+    padding: 0.6rem 1.2rem;
+    cursor: pointer;
+    font-size: 0.95rem;
+    color: #f1f1f1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.suggestion_item:hover {
+    background-color: #373737;
+}
+
+.suggestion_icon {
+    color: #aaa;
+    font-size: 0.9rem;
+}
 /* User Controls Section */
 .profile_section {
     display: flex;
@@ -226,17 +267,18 @@ body {
 }
 
 /* Main Cards Grid */
+/* Modified Video Card Design for Absolute Symmetry */
 .video_grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    gap: 2.5rem 1rem;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 2rem 1.2rem;
 }
 
-/* Video Individual Card */
 .video_card {
     display: flex;
     flex-direction: column;
     gap: 0.75rem;
+    width: 100%;
 }
 
 .thumbnail_wrapper {
@@ -245,6 +287,7 @@ body {
     aspect-ratio: 16 / 9;
     border-radius: 12px;
     overflow: hidden;
+    background-color: #222;
 }
 
 .video_thumbnail {
@@ -253,57 +296,99 @@ body {
     object-fit: cover;
 }
 
-.video_duration {
-    position: absolute;
-    bottom: 8px;
-    right: 8px;
-    background-color: rgba(0, 0, 0, 0.8);
-    padding: 2px 4px;
-    border-radius: 4px;
-    font-size: 0.75rem;
-    font-weight: 500;
-}
-
 .video_details_wrapper {
     display: flex;
     gap: 0.75rem;
     position: relative;
+    width: 100%;
 }
 
 .channel_avatar {
     width: 36px;
     height: 36px;
-    background-color: #333;
     border-radius: 50%;
+    object-fit: cover; /* Image ko bina pichkaye circle me fit rakhega */
     flex-shrink: 0;
 }
 
 .text_details {
     display: flex;
     flex-direction: column;
-    gap: 0.25rem;
-    padding-right: 15px;
+    gap: 0.15rem;
+    padding-right: 20px;
+    flex-grow: 1;
 }
 
 .video_title {
     font-size: 0.95rem;
     font-weight: 500;
-    line-height: 1.4;
+    line-height: 1.35;
+    color: #f1f1f1;
     display: -webkit-box;
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
+    margin-bottom: 0.2rem;
 }
 
-.channel_name, .video_metadata {
+.channel_name {
     font-size: 0.85rem;
     color: #aaa;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.yt_metadata_row {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.85rem;
+    color: #aaa;
+    margin-top: 2px;
+}
+
+.metadata_text {
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.metadata_delimiter {
+    color: #aaa;
+    padding: 0 2px;
 }
 
 .options_dots {
     position: absolute;
-    top: 0;
+    top: 2px;
     right: 0;
     color: #aaa;
     cursor: pointer;
+    font-size: 1rem;
+}
+
+/* loader */
+.loader_container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    grid-column: 1 / -1; /* Pure grid layout ke center mein lane ke liye */
+    padding: 4rem 0;
+}
+
+/* Rolling Circle Core Animation */
+.youtube_spinner {
+    width: 40px;
+    height: 40px;
+    border: 3px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    border-top-color: #f1f1f1; /* Spinner color */
+    animation: spin_loader 0.8s linear infinite;
+}
+
+@keyframes spin_loader {
+    to {
+        transform: rotate(360deg);
+    }
 }
